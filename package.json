@@ -1,0 +1,15 @@
+{
+ "name": "face-attendance",
+ "version": "1.0.0",
+ "main": "app.js",
+ "scripts": {
+  "start": "node app.js"
+ },
+ "dependencies": {
+  "body-parser": "^2.2.2",
+  "ejs": "^3.1.10",
+  "express": "^5.2.1",
+  "node": "^24.12.0",
+  "pg": "^8.16.3"
+ }
+}
